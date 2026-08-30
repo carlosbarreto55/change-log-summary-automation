@@ -1,4 +1,5 @@
 {
+  "report_mode": "ai_summary",
   "repository_path": "../../linux",
   "head_ref": "b95f03f04d475aa6719d15a636ddf32222d55657",
   "user_config_path": "userIT.json",
