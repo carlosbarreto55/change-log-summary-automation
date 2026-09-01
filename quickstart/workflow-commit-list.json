@@ -1,0 +1,11 @@
+{
+  "report_mode": "commit_list",
+  "repository_update_mode": "read_only",
+  "repository_path": "C:\\Projects\\ExampleApp",
+  "head_ref": "refs/heads/master",
+  "base_ref": "v1.0.0",
+  "user_config_path": "users.json",
+  "module_config_path": "modules.json",
+  "database_paths_config_path": "database-paths.json",
+  "output_path": "C:\\Projects\\change-log-summary-automation\\output\\ReleaseReport.pdf"
+}

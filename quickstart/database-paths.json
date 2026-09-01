@@ -1,0 +1,6 @@
+{
+  "paths": [
+    "modules/loyalty/src/main/java/com/example/app/loyalty/database/LoyaltyMigrationDispatcher.kt",
+    "modules/payments/src/main/java/com/example/app/payments/database/PaymentsDatabase.kt"
+  ]
+}
