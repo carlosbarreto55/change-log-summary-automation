@@ -1,0 +1,7 @@
+{
+  "approved_author_emails": [
+    "alice.dev@example.com",
+    "bob.engineer@example.com",
+    "carol.maintainer@example.com"
+  ]
+}

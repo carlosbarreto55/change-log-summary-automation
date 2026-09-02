@@ -1,0 +1,19 @@
+{
+  "modules": [
+    {
+      "name": "Global Loyalty",
+      "tags": ["GlobalLoyalty"],
+      "section": "GlobalLoyalty"
+    },
+    {
+      "name": "payments",
+      "tags": ["Pix"],
+      "section": "Pix"
+    },
+    {
+      "name": "Transit Open Loop",
+      "tags": ["TransitOpenLoop"],
+      "section": "TransitOpenLoop"
+    }
+  ]
+}
